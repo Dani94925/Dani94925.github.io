@@ -45,15 +45,15 @@ Full-quality video: [docs/demo.mp4](docs/demo.mp4)
 
 <img src="docs/code-kick.png" alt="The kick sequence in app.js" width="100%">
 
-The kick sequence chains animations with `async`/`await`: run in, wind up, strike, wait for the photo to roll back, then run off.
+The kick sequence chains animations with `async`/`await`: run in, wind up, strike, launch the photo along a keyframed path, then run off.
 
-| Config | Security |
+| Config-driven links | Bounce keyframes |
 |---|---|
-| <img src="docs/code-config.png" alt="config.js with name, bio and links" width="100%"> | <img src="docs/code-security.png" alt="Escaping and URL checks in app.js" width="100%"> |
+| <img src="docs/code-config.png" alt="config.js" width="100%"> | <img src="docs/code-css.png" alt="style.css bounce animation" width="100%"> |
 
-| CSS | HTML |
+| Output escaping and URL allow-list | Security headers |
 |---|---|
-| <img src="docs/code-css.png" alt="style.css glass buttons and keyframes" width="100%"> | <img src="docs/code-html.png" alt="index.html head with Content Security Policy" width="100%"> |
+| <img src="docs/code-security.png" alt="Escaping and URL checks in app.js" width="100%"> | <img src="docs/code-html.png" alt="index.html head with Content Security Policy" width="100%"> |
 
 ## Process
 
